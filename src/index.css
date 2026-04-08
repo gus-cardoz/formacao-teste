@@ -1,0 +1,474 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #90660E, #D8BA67, #90660E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gold-gradient em,
+.text-gold-gradient strong,
+.text-gold-gradient span {
+  background: inherit;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes zoomPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalSlideUp {
+  from { opacity: 0; transform: translateY(30px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@font-face {
+  font-family: "Quincy CF";
+  src: url("/fonts/Quincy Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quincy CF";
+  src: url("/fonts/Quincy Light Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quincy CF";
+  src: url("/fonts/Quincy Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("/fonts/Gotham-Book.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("/fonts/Gotham-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Gotham", sans-serif;
+  line-height: 1.4;
+  color: #ffffff;
+  background-color: #081e3b;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  section .dobra8-spacing img.mb-8 { margin-bottom: 56px !important; }
+  section .dobra8-spacing h2 { margin-bottom: 0 !important; }
+  section .dobra8-spacing { margin-bottom: 10px !important; }
+
+  .hero-mobile-bg {
+    background-image: url('/assets/BG 1 MOBILE.webp') !important;
+  }
+
+  .hero-mobile-bg {
+    align-items: flex-end !important;
+    padding-bottom: 0px !important;
+    padding-top: 130px !important;
+    height: auto !important;
+    min-height: unset !important;
+    max-height: unset !important;
+    background-size: 100% auto !important;
+    background-position: top center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  .hero-mobile-bg h1 {
+    margin-bottom: 12px !important;
+  }
+
+  .hero-mobile-bg p {
+    margin-bottom: 16px !important;
+  }
+
+  section > div {
+    max-width: 360px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  section:not(.hero-mobile-bg):not(.obrigado-hero-mobile):not(.aplicacao-hero-mobile):not(.formulario-hero-mobile):not(.lista-espera-hero-mobile) {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+  }
+
+  .obrigado-hero-mobile {
+    background-image: url('/assets/BG OBG MOBILE.webp') !important;
+  }
+
+  .aplicacao-hero-mobile {
+    background-image: url('/assets/BG BASE DESKTOP.webp') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    text-align: center !important;
+  }
+
+  .aplicacao-hero-mobile * {
+    text-align: center !important;
+  }
+
+  .aplicacao-hero-mobile > div:nth-child(2) {
+    max-width: 360px !important;
+    margin: 0 auto !important;
+  }
+
+  .formulario-hero-mobile {
+    background-image: url('/assets/BG BASE DESKTOP.webp') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    text-align: center !important;
+  }
+
+  .formulario-hero-mobile * {
+    text-align: center !important;
+  }
+
+  .formulario-hero-mobile > div:nth-child(2) {
+    max-width: 360px !important;
+    margin: 0 auto !important;
+  }
+
+  .formulario-hero-mobile > div:nth-child(2) * {
+    max-width: 100% !important;
+  }
+
+  .formulario-hero-mobile > div:nth-child(2) > div {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .lista-espera-hero-mobile {
+    background-image: url('/assets/bg1 espera mobile.webp') !important;
+    background-size: 120% auto !important;
+    background-position: top center !important;
+    background-repeat: no-repeat !important;
+    background-color: #061933 !important;
+    text-align: center !important;
+    min-height: auto !important;
+  }
+
+  .lista-espera-hero-mobile > div {
+    padding-top: 190px !important;
+  }
+
+  .obrigado-dobra2 {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .obrigado-dobra2 > div {
+    padding: 0 !important;
+    margin: 0 auto !important;
+    max-width: 360px !important;
+  }
+
+  .obrigado-footer-text {
+    font-size: 12px !important;
+  }
+
+  .obrigado-hero-mobile > div:last-child {
+    padding-top: 140px !important;
+    padding-bottom: 40px !important;
+  }
+
+  .dobra2-mobile {
+    text-align: left !important;
+  }
+
+  .dobra2-mobile * {
+    text-align: left !important;
+  }
+
+  .dobra2-mobile .w-14 {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .dobra2-mobile .w-8 {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  section .mb-16, section .mb-14, section .mb-12, section .mb-10 {
+    margin-bottom: 20px !important;
+  }
+
+  section .mb-8, section .mb-6, section .mb-5 {
+    margin-bottom: 12px !important;
+  }
+
+  section .pt-12 {
+    padding-top: 20px !important;
+  }
+
+  section .mt-12, section .mt-10, section .mt-20 {
+    margin-top: 20px !important;
+  }
+
+  section .grid {
+    gap: 12px !important;
+  }
+
+  section .text-\[32px\] {
+    font-size: 24px !important;
+  }
+
+  section .tracking-widest {
+    font-size: 12px !important;
+  }
+
+  section .space-y-10 > * + *, section .space-y-8 > * + * {
+    margin-top: 16px !important;
+  }
+
+  section .gap-8, section .gap-6 {
+    gap: 12px !important;
+  }
+
+  section .mb-32 {
+    margin-bottom: 50px !important;
+  }
+
+  .phase-title-mobile {
+    font-size: 22px !important;
+  }
+
+  section .text-\[11px\] {
+    font-size: 11px !important;
+  }
+
+  section .benefits-grid-mobile.benefits-grid-mobile {
+    gap: 40px !important;
+    row-gap: 40px !important;
+  }
+
+  .dobra8-mobile {
+    text-align: center !important;
+  }
+
+  .dobra8-mobile img,
+  .dobra8-mobile h2,
+  .dobra8-mobile p,
+  .dobra8-mobile .font-serif {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .dobra8-mobile .space-y-4 {
+    text-align: left !important;
+  }
+
+  .dobra8-mobile .space-y-4 * {
+    text-align: left !important;
+  }
+
+  .benefits-grid-mobile > div > div {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06) !important;
+    border: none !important;
+  }
+
+  .font-serif {
+    font-size: 30px !important;
+    line-height: 1.1 !important;
+  }
+
+  .font-serif strong, .font-serif em, .font-serif span {
+    font-size: 30px !important;
+    line-height: 1.1 !important;
+  }
+
+  .lista-espera-h1, .lista-espera-h1 strong, .lista-espera-h1 em, .lista-espera-h1 span {
+    font-size: 28px !important;
+  }
+
+  .cta-subtext-mobile {
+    font-size: 13px !important;
+    line-height: 1.3 !important;
+  }
+
+  .font-sans, p, span, li, a, strong {
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+  }
+
+  a[class*="bg-gradient"], a[class*="rounded-lg"] {
+    width: 360px !important;
+    max-width: 100% !important;
+    white-space: nowrap !important;
+    font-size: 13px !important;
+    height: 60px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+}
+
+/* Mentoras Page */
+.hero-bg {
+  background-size: cover;
+  background-image: url('/assets/BG MENTORAS MOBILE.webp') !important;
+}
+.hero-content {
+  padding-top: 150px;
+  padding-bottom: 40px;
+}
+.hero-logo {
+  width: 160px;
+  height: auto;
+  margin-bottom: 20px !important;
+}
+.hero-head {
+  font-size: 30px;
+  max-width: 360px;
+  margin-bottom: 10px !important;
+}
+.hero-subhead {
+  font-size: 16px;
+  max-width: 360px;
+  margin-bottom: 24px !important;
+}
+.mobile-only {
+  display: inline;
+}
+.desktop-only {
+  display: none;
+}
+.mentora-foto {
+  aspect-ratio: 3/3;
+  object-position: top;
+}
+.mentoras-grid {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .hero-bg {
+    background-size: cover;
+    background-image: url('/assets/BG MENTORAS DESKTOP.webp') !important;
+  }
+  .hero-content {
+    padding-top: 230px;
+    padding-bottom: 80px;
+  }
+  .hero-logo {
+    width: 250px;
+    margin-bottom: 40px !important;
+  }
+  .mobile-only {
+    display: none;
+  }
+  .desktop-only {
+    display: inline;
+  }
+  .hero-head {
+    font-size: 48px;
+    max-width: none;
+    margin-bottom: 16px !important;
+  }
+  .hero-subhead {
+    font-size: 20px;
+    max-width: 800px;
+    margin-bottom: 40px !important;
+  }
+  .mentora-foto {
+    aspect-ratio: 3/4;
+    object-position: center;
+  }
+  .mentoras-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .mentoras-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Timeline fade-in animations */
+.timeline-phase {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.timeline-phase.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.timeline-phase:nth-child(2) {
+  transition-delay: 0.15s;
+}
+
+.timeline-phase:nth-child(3) {
+  transition-delay: 0.3s;
+}
+
+/* Timeline line grow animation */
+.timeline-line {
+  transform-origin: top;
+  animation: timeline-grow 2s ease forwards;
+}
+
+@keyframes timeline-grow {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+
+/* Dot pulse */
+.timeline-dot {
+  animation: dot-pulse 2s ease-in-out infinite;
+}
+
+@keyframes dot-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(214, 184, 101, 0.3); }
+  50% { box-shadow: 0 0 20px 6px rgba(214, 184, 101, 0.15); }
+}
